@@ -1,0 +1,21 @@
+{
+ "overall_retention": 0.42466960352422906,
+ "per_kind": {
+  "bfcl_abstain": {
+   "kept": 482,
+   "of": 482
+  },
+  "bfcl_multiple": {
+   "kept": 0,
+   "of": 270
+  },
+  "bfcl_parallel": {
+   "kept": 0,
+   "of": 156
+  },
+  "bfcl_single": {
+   "kept": 0,
+   "of": 227
+  }
+ }
+}

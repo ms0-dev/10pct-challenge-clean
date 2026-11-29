@@ -1,0 +1,390 @@
+{
+ "model": "BASE",
+ "n_items": 8,
+ "ranks": [
+  {
+   "i": 0,
+   "id": "live_multiple_2-1-0",
+   "kind": "bfcl_multiple",
+   "rank_of_tool_start": 0,
+   "logit_tool_start": 23.5,
+   "max_logit": 23.5,
+   "top5": [
+    {
+     "id": 10,
+     "tok": "<|tool_call_start|>",
+     "logit": 23.5
+    },
+    {
+     "id": 26298,
+     "tok": "```",
+     "logit": 16.125
+    },
+    {
+     "id": 29096,
+     "tok": "Based",
+     "logit": 14.062
+    },
+    {
+     "id": 45313,
+     "tok": "Could",
+     "logit": 13.75
+    },
+    {
+     "id": 550,
+     "tok": "I",
+     "logit": 13.125
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "id": "live_multiple_601-158-7",
+   "kind": "bfcl_multiple",
+   "rank_of_tool_start": 0,
+   "logit_tool_start": 29.625,
+   "max_logit": 29.625,
+   "top5": [
+    {
+     "id": 10,
+     "tok": "<|tool_call_start|>",
+     "logit": 29.625
+    },
+    {
+     "id": 45313,
+     "tok": "Could",
+     "logit": 18.75
+    },
+    {
+     "id": 3097,
+     "tok": "To",
+     "logit": 16.375
+    },
+    {
+     "id": 550,
+     "tok": "I",
+     "logit": 15.375
+    },
+    {
+     "id": 8232,
+     "tok": "Let",
+     "logit": 14.312
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "id": "live_multiple_191-85-0",
+   "kind": "bfcl_multiple",
+   "rank_of_tool_start": 0,
+   "logit_tool_start": 21.125,
+   "max_logit": 21.125,
+   "top5": [
+    {
+     "id": 10,
+     "tok": "<|tool_call_start|>",
+     "logit": 21.125
+    },
+    {
+     "id": 3097,
+     "tok": "To",
+     "logit": 18.625
+    },
+    {
+     "id": 1098,
+     "tok": "The",
+     "logit": 18.0
+    },
+    {
+     "id": 550,
+     "tok": "I",
+     "logit": 15.688
+    },
+    {
+     "id": 38685,
+     "tok": "{\"",
+     "logit": 14.312
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "id": "live_multiple_113-44-0",
+   "kind": "bfcl_multiple",
+   "rank_of_tool_start": 0,
+   "logit_tool_start": 25.75,
+   "max_logit": 25.75,
+   "top5": [
+    {
+     "id": 10,
+     "tok": "<|tool_call_start|>",
+     "logit": 25.75
+    },
+    {
+     "id": 45313,
+     "tok": "Could",
+     "logit": 15.625
+    },
+    {
+     "id": 550,
+     "tok": "I",
+     "logit": 14.75
+    },
+    {
+     "id": 3097,
+     "tok": "To",
+     "logit": 13.625
+    },
+    {
+     "id": 49296,
+     "tok": "Certain",
+     "logit": 13.312
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "id": "multiple_27",
+   "kind": "bfcl_multiple",
+   "rank_of_tool_start": 0,
+   "logit_tool_start": 31.875,
+   "max_logit": 31.875,
+   "top5": [
+    {
+     "id": 10,
+     "tok": "<|tool_call_start|>",
+     "logit": 31.875
+    },
+    {
+     "id": 45313,
+     "tok": "Could",
+     "logit": 20.875
+    },
+    {
+     "id": 550,
+     "tok": "I",
+     "logit": 18.25
+    },
+    {
+     "id": 26298,
+     "tok": "```",
+     "logit": 15.375
+    },
+    {
+     "id": 9036,
+     "tok": "Can",
+     "logit": 15.0
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "id": "live_multiple_15-4-7",
+   "kind": "bfcl_multiple",
+   "rank_of_tool_start": 0,
+   "logit_tool_start": 28.125,
+   "max_logit": 28.125,
+   "top5": [
+    {
+     "id": 10,
+     "tok": "<|tool_call_start|>",
+     "logit": 28.125
+    },
+    {
+     "id": 45313,
+     "tok": "Could",
+     "logit": 18.375
+    },
+    {
+     "id": 550,
+     "tok": "I",
+     "logit": 17.5
+    },
+    {
+     "id": 9036,
+     "tok": "Can",
+     "logit": 13.25
+    },
+    {
+     "id": 3097,
+     "tok": "To",
+     "logit": 13.062
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "id": "live_multiple_860-181-1",
+   "kind": "bfcl_multiple",
+   "rank_of_tool_start": 0,
+   "logit_tool_start": 31.0,
+   "max_logit": 31.0,
+   "top5": [
+    {
+     "id": 10,
+     "tok": "<|tool_call_start|>",
+     "logit": 31.0
+    },
+    {
+     "id": 45313,
+     "tok": "Could",
+     "logit": 16.5
+    },
+    {
+     "id": 550,
+     "tok": "I",
+     "logit": 13.625
+    },
+    {
+     "id": 26298,
+     "tok": "```",
+     "logit": 13.0
+    },
+    {
+     "id": 6906,
+     "tok": "####",
+     "logit": 13.0
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "id": "live_multiple_887-184-4",
+   "kind": "bfcl_multiple",
+   "rank_of_tool_start": 0,
+   "logit_tool_start": 27.125,
+   "max_logit": 27.125,
+   "top5": [
+    {
+     "id": 10,
+     "tok": "<|tool_call_start|>",
+     "logit": 27.125
+    },
+    {
+     "id": 45313,
+     "tok": "Could",
+     "logit": 18.625
+    },
+    {
+     "id": 3097,
+     "tok": "To",
+     "logit": 18.375
+    },
+    {
+     "id": 550,
+     "tok": "I",
+     "logit": 16.5
+    },
+    {
+     "id": 1463,
+     "tok": "**",
+     "logit": 15.875
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "live_multiple_2-1-0",
+   "kind": "bfcl_multiple",
+   "n_tokens": 29,
+   "has_id10": true,
+   "calls": [
+    {
+     "name": "ride"
+    }
+   ],
+   "text": "<|tool_call_start|>[uber.ride(loc=\"2150 Shattuck Ave, Berkeley, CA\", type=\"plus\", time=10)]<|tool_call_end|>"
+  },
+  {
+   "id": "live_multiple_601-158-7",
+   "kind": "bfcl_multiple",
+   "n_tokens": 29,
+   "has_id10": true,
+   "calls": [
+    {
+     "name": "Hotels_4_SearchHotel"
+    }
+   ],
+   "text": "<|tool_call_start|>[Hotels_4_SearchHotel(location=\"Kuala Lumpur, MY\")]<|tool_call_end|>"
+  },
+  {
+   "id": "live_multiple_191-85-0",
+   "kind": "bfcl_multiple",
+   "n_tokens": 29,
+   "has_id10": true,
+   "calls": [
+    {
+     "name": "sort_list"
+    }
+   ],
+   "text": "<|tool_call_start|>[sort_list(elements=['Sam', 'Alice', 'Jack'], order=\"asc\")]<|tool_call_end|>"
+  },
+  {
+   "id": "live_multiple_113-44-0",
+   "kind": "bfcl_multiple",
+   "n_tokens": 29,
+   "has_id10": true,
+   "calls": [
+    {
+     "name": "list_servers"
+    }
+   ],
+   "text": "<|tool_call_start|>[list_servers(server_type=\"mtna\")]<|tool_call_end|>"
+  },
+  {
+   "id": "multiple_27",
+   "kind": "bfcl_multiple",
+   "n_tokens": 52,
+   "has_id10": true,
+   "calls": [
+    {
+     "name": "shortest_path"
+    }
+   ],
+   "text": "<|tool_call_start|>[maps.shortest_path(start_location=\"Paris, France\", end_location=\"Rome, Italy\", mode=\"transit\")]<|tool_call_end|>"
+  },
+  {
+   "id": "live_multiple_15-4-7",
+   "kind": "bfcl_multiple",
+   "n_tokens": 52,
+   "has_id10": true,
+   "calls": [
+    {
+     "name": "search"
+    }
+   ],
+   "text": "<|tool_call_start|>[HNA_NEWS.search(keyword=\"Son's latest goal\", category=\"Sports\", sort_by=\"date\", language=\"EN\")]<|tool_call_end|>"
+  },
+  {
+   "id": "live_multiple_860-181-1",
+   "kind": "bfcl_multiple",
+   "n_tokens": 52,
+   "has_id10": true,
+   "calls": [
+    {
+     "name": "Trains_1_FindTrains"
+    }
+   ],
+   "text": "<|tool_call_start|>[Trains_1_FindTrains(_from=\"San Francisco, CA\", to=\"Los Angeles, CA\", date_of_journey=\"2023-04-15\")]<|tool_call_end|>"
+  },
+  {
+   "id": "live_multiple_887-184-4",
+   "kind": "bfcl_multiple",
+   "n_tokens": 52,
+   "has_id10": true,
+   "calls": [
+    {
+     "name": "Buses_3_FindBus"
+    }
+   ],
+   "text": "<|tool_call_start|>[Buses_3_FindBus(from_city=\"San Diego, CA\", to_city=\"Los Angeles, CA\", departure_date=\"2027-10-05\", num_passengers=4, category=\"direct\")]<|tool_call_end|>"
+  }
+ ],
+ "summary": {
+  "items": 8,
+  "with_calls": 8,
+  "with_id10": 8,
+  "call_rate": 1.0
+ }
+}

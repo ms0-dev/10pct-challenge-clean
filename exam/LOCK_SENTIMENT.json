@@ -1,0 +1,22 @@
+{
+  "task": "Commercial multi-source sentiment analysis (greedy free generation)",
+  "base_model": "LiquidAI/LFM2-8B-A1B",
+  "locked_at_utc": "2026-11-28T21:45:17Z",
+  "exam_file": "exam/exam_sentiment.jsonl",
+  "exam_sha256": "03553e48aae63038631a64bb0726161a9d2b7c1fa94dc5de6228aaacd3e7517a",
+  "exam_count": 2400,
+  "per_class": {
+    "positive": 1200,
+    "negative": 1200
+  },
+  "per_source": {
+    "sst2": 800,
+    "imdb": 800,
+    "amazon_unseen": 800
+  },
+  "unseen_source_count": 800,
+  "teach_file": "exam/teach_sentiment.jsonl",
+  "teach_sha256": "528bfd188e02042557c489e8f21d2a3d9838021b5d7f77260f8033a5769194b3",
+  "teach_count": 400,
+  "calibration_sources": "SST-2 train (256 unlabelled) + IMDB train (256 unlabelled); zero exam or Amazon items"
+}

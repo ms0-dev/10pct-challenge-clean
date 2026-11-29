@@ -1,0 +1,5 @@
+# Keep locked exam hashes reproducible on any platform.
+# LOCK.json / PROTOCOL.md record sha256 of LF-encoded files.
+* text=auto eol=lf
+*.png binary
+*.tgz binary

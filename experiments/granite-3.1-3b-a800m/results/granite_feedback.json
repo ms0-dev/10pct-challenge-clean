@@ -1,0 +1,32 @@
+{
+  "model": "ibm-granite/granite-3.1-3b-a800m-instruct",
+  "target_class": "negative",
+  "n_annotations": 23,
+  "empty": {
+    "pruned": 0,
+    "target_ok": 10,
+    "target_tot": 183,
+    "other_ok": 40,
+    "other_tot": 117,
+    "nearby_ok": 43,
+    "nearby_tot": 200
+  },
+  "shuffled": {
+    "pruned": 0,
+    "target_ok": 10,
+    "target_tot": 183,
+    "other_ok": 40,
+    "other_tot": 117,
+    "nearby_ok": 43,
+    "nearby_tot": 200
+  },
+  "real": {
+    "pruned": 0,
+    "target_ok": 10,
+    "target_tot": 183,
+    "other_ok": 40,
+    "other_tot": 117,
+    "nearby_ok": 43,
+    "nearby_tot": 200
+  }
+}

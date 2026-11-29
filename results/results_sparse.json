@@ -1,0 +1,38 @@
+{
+ "artifact": "sparse dimension-pruned (all 32 experts, top-768/1792 dims by activation, 3-bit experts, 4-bit non-experts and tied head)",
+ "exam": {
+  "items": 2040,
+  "sha256": "d75a567816a8b103f7fdab86affe1b288b9c75b847a6ed56f109715a87de8abf",
+  "base_correct": 1135,
+  "artifact_correct": 857,
+  "artifact_acc": 0.4200980392156863,
+  "by_kind": {
+   "bfcl_single": {"artifact": 219, "base": 227, "n": 400},
+   "bfcl_multiple": {"artifact": 268, "base": 270, "n": 400},
+   "bfcl_parallel": {"artifact": 86, "base": 156, "n": 440},
+   "bfcl_abstain": {"artifact": 284, "base": 482, "n": 800}
+  },
+  "retention": {
+   "overall": {"kept": 784, "of": 1135, "rate": 0.690748898678414},
+   "bfcl_single": {"kept": 212, "of": 227, "rate": 0.933920704845815},
+   "bfcl_multiple": {"kept": 246, "of": 270, "rate": 0.9111111111111111},
+   "bfcl_parallel": {"kept": 83, "of": 156, "rate": 0.532051282051282},
+   "bfcl_abstain": {"kept": 243, "of": 482, "rate": 0.504149377593361}
+  }
+ },
+ "size": {
+  "base_fp16_bytes": 16680151504,
+  "shards_bytes": 1654007034,
+  "shards_pct": 9.9165,
+  "tree_bytes": 1658795814,
+  "tree_pct": 9.9452,
+  "tarball_bytes": 1641590590,
+  "tarball_sha256": "f39485acb2d82b4b15b727f1952b41472770ab7ddcd38f735413ccef1383e683"
+ },
+ "calls": {
+  "bfcl_single_with_calls": 397,
+  "bfcl_multiple_with_calls": 390,
+  "bfcl_parallel_with_calls": 364,
+  "bfcl_abstain_with_calls": 516
+ }
+}

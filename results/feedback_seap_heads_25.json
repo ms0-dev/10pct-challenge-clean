@@ -1,0 +1,14 @@
+{
+ "real": {
+  "locked_correct": 0,
+  "of": 25
+ },
+ "shuffled": {
+  "locked_correct": 2,
+  "of": 25
+ },
+ "empty": {
+  "locked_correct": 0,
+  "of": 25
+ }
+}

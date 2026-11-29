@@ -1,0 +1,11 @@
+{
+ "n": 200,
+ "sha256": "274ec27b2605860a694f89ac8f67b82312ca764f861432a1263cba6460a5069e",
+ "source": "BFCL_v3_multiple+live_multiple unused tail",
+ "disjoint_from": [
+  "exam_bfcl.jsonl",
+  "teach_bfcl.jsonl",
+  "annot_bfcl.jsonl"
+ ],
+ "hashed_before_any_model_run": true
+}

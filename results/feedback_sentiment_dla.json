@@ -1,0 +1,40 @@
+{
+  "source": "cardiffnlp/tweet_eval (sentiment, disjoint from exam)",
+  "target_class": "negative",
+  "nearby_class": "positive",
+  "n_annotations": 22,
+  "empty": {
+    "pruned_moe": 0,
+    "pruned_op": 0,
+    "target_ok": 158,
+    "target_tot": 183,
+    "other_ok": 109,
+    "other_tot": 117,
+    "nearby_exam_ok": 187,
+    "nearby_exam_tot": 200
+  },
+  "shuffled": {
+    "pruned_moe": 0,
+    "pruned_op": 0,
+    "ann_before": 6,
+    "ann_after": 6,
+    "target_ok": 158,
+    "target_tot": 183,
+    "other_ok": 109,
+    "other_tot": 117,
+    "nearby_exam_ok": 187,
+    "nearby_exam_tot": 200
+  },
+  "real": {
+    "pruned_moe": 150,
+    "pruned_op": 0,
+    "ann_before": 10,
+    "ann_after": 16,
+    "target_ok": 169,
+    "target_tot": 183,
+    "other_ok": 104,
+    "other_tot": 117,
+    "nearby_exam_ok": 185,
+    "nearby_exam_tot": 200
+  }
+}

@@ -1,0 +1,45 @@
+{
+ "hidden": 1792,
+ "probes": [
+  {
+   "rank": 2,
+   "logit": 15.12,
+   "call": false
+  },
+  {
+   "rank": 1,
+   "logit": 20.75,
+   "call": false
+  },
+  {
+   "rank": 4,
+   "logit": 15.69,
+   "call": false
+  },
+  {
+   "rank": 0,
+   "logit": 17.12,
+   "call": true
+  },
+  {
+   "rank": 0,
+   "logit": 22.5,
+   "call": true
+  },
+  {
+   "rank": 1,
+   "logit": 19.75,
+   "call": true
+  },
+  {
+   "rank": 0,
+   "logit": 20.88,
+   "call": true
+  },
+  {
+   "rank": 7,
+   "logit": 16.62,
+   "call": false
+  }
+ ]
+}

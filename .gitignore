@@ -1,0 +1,12 @@
+# artifact shards are distributed as a GitHub Release, not committed here
+artifact/*.pt.zst
+artifact/tokenizer/
+*.tgz
+*.tar.gz
+__pycache__/
+*.pyc
+
+# Machine-local environments and generated experiment artifacts
+/.venv/
+/art_*/
+/scratch/art_*/

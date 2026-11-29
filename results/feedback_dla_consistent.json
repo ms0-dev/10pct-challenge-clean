@@ -1,0 +1,35 @@
+{
+  "artifact": "art_s1 (LiquidAI/LFM2-8B-A1B, 9.88% fp16)",
+  "method": "consistency-filtered forward-only DLA pruning (expert channels + operator columns) with rollback",
+  "dataset": "exam/teach_bfcl.jsonl (disjoint split: 22 annotations = 15 abstain mistakes + 7 call protects; 40 locked unseen abstain; 40 nearby unseen call)",
+  "results": {
+    "empty": {
+      "pruned_expert": 0,
+      "pruned_operator": 0,
+      "locked_abstain": "16/40",
+      "locked_abstain_pct": 40.0,
+      "nearby_call": "37/40",
+      "nearby_call_pct": 92.5
+    },
+    "real": {
+      "pruned_expert": 1800,
+      "pruned_operator": 72,
+      "locked_abstain": "20/40",
+      "locked_abstain_pct": 50.0,
+      "delta_vs_empty_pct": 10.0,
+      "delta_vs_shuffled_pct": 10.0,
+      "nearby_call": "36/40",
+      "nearby_call_pct": 90.0,
+      "nearby_retention_pct": 97.3
+    },
+    "shuffled": {
+      "pruned_expert": 1800,
+      "pruned_operator": 41,
+      "locked_abstain": "16/40",
+      "locked_abstain_pct": 40.0,
+      "delta_vs_empty_pct": 0.0,
+      "nearby_call": "36/40",
+      "nearby_call_pct": 90.0
+    }
+  }
+}

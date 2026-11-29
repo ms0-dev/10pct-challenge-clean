@@ -1,0 +1,32 @@
+{
+  "model": "allenai/OLMoE-1B-7B-0125-Instruct",
+  "target_class": "positive",
+  "n_annotations": 23,
+  "empty": {
+    "pruned": 0,
+    "target_ok": 91,
+    "target_tot": 117,
+    "other_ok": 179,
+    "other_tot": 183,
+    "nearby_ok": 183,
+    "nearby_tot": 200
+  },
+  "shuffled": {
+    "pruned": 100,
+    "target_ok": 103,
+    "target_tot": 117,
+    "other_ok": 169,
+    "other_tot": 183,
+    "nearby_ok": 185,
+    "nearby_tot": 200
+  },
+  "real": {
+    "pruned": 200,
+    "target_ok": 116,
+    "target_tot": 117,
+    "other_ok": 114,
+    "other_tot": 183,
+    "nearby_ok": 186,
+    "nearby_tot": 200
+  }
+}

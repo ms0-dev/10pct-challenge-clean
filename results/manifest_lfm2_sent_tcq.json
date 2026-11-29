@@ -1,0 +1,120 @@
+{
+ "model": "LiquidAI/LFM2-8B-A1B",
+ "fp16_bytes": 16680151504,
+ "method": "Selective 6b/4b non-experts + 32/32 2D-Hadamard Bitshift TCQ (S=256) + BCOS + 40 unlabelled DC-bias prunes",
+ "schedule": {
+  "embed": "5b g128",
+  "attn_dense": "5b g64",
+  "conv": "5b g128",
+  "L2_10": "384@3+640@2",
+  "L11_23": "256@3+768@2"
+ },
+ "shards": [
+  {
+   "file": "embed.pt.zst",
+   "bytes": 83618015
+  },
+  {
+   "file": "layer_00.pt.zst",
+   "bytes": 36204162
+  },
+  {
+   "file": "layer_01.pt.zst",
+   "bytes": 38851312
+  },
+  {
+   "file": "layer_02.pt.zst",
+   "bytes": 67242564
+  },
+  {
+   "file": "layer_03.pt.zst",
+   "bytes": 70431163
+  },
+  {
+   "file": "layer_04.pt.zst",
+   "bytes": 70964092
+  },
+  {
+   "file": "layer_05.pt.zst",
+   "bytes": 71089451
+  },
+  {
+   "file": "layer_06.pt.zst",
+   "bytes": 67247236
+  },
+  {
+   "file": "layer_07.pt.zst",
+   "bytes": 71111824
+  },
+  {
+   "file": "layer_08.pt.zst",
+   "bytes": 71117000
+  },
+  {
+   "file": "layer_09.pt.zst",
+   "bytes": 71122041
+  },
+  {
+   "file": "layer_10.pt.zst",
+   "bytes": 67255846
+  },
+  {
+   "file": "layer_11.pt.zst",
+   "bytes": 67975037
+  },
+  {
+   "file": "layer_12.pt.zst",
+   "bytes": 67974079
+  },
+  {
+   "file": "layer_13.pt.zst",
+   "bytes": 67977588
+  },
+  {
+   "file": "layer_14.pt.zst",
+   "bytes": 64113640
+  },
+  {
+   "file": "layer_15.pt.zst",
+   "bytes": 67980330
+  },
+  {
+   "file": "layer_16.pt.zst",
+   "bytes": 67985853
+  },
+  {
+   "file": "layer_17.pt.zst",
+   "bytes": 67982516
+  },
+  {
+   "file": "layer_18.pt.zst",
+   "bytes": 64126931
+  },
+  {
+   "file": "layer_19.pt.zst",
+   "bytes": 67987257
+  },
+  {
+   "file": "layer_20.pt.zst",
+   "bytes": 67984070
+  },
+  {
+   "file": "layer_21.pt.zst",
+   "bytes": 64121700
+  },
+  {
+   "file": "layer_22.pt.zst",
+   "bytes": 67982225
+  },
+  {
+   "file": "layer_23.pt.zst",
+   "bytes": 67999336
+  },
+  {
+   "file": "final.pt.zst",
+   "bytes": 2023
+  }
+ ],
+ "total_bytes": 1658447291,
+ "pct_of_fp16": 9.942639253620055
+}

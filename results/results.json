@@ -1,0 +1,133 @@
+{
+ "exam": {
+  "items": 2040,
+  "sha256": "d75a567816a8b103f7fdab86affe1b288b9c75b847a6ed56f109715a87de8abf",
+  "base": {
+   "n": 2040,
+   "correct": 1135,
+   "acc": 0.5563725490196079,
+   "by_kind": {
+    "bfcl_single": {
+     "correct": 227,
+     "n": 400,
+     "acc": 0.5675
+    },
+    "bfcl_multiple": {
+     "correct": 270,
+     "n": 400,
+     "acc": 0.675
+    },
+    "bfcl_parallel": {
+     "correct": 156,
+     "n": 440,
+     "acc": 0.35454545454545455
+    },
+    "bfcl_abstain": {
+     "correct": 482,
+     "n": 800,
+     "acc": 0.6025
+    }
+   }
+  },
+  "artifact": {
+   "n": 2040,
+   "correct": 800,
+   "acc": 0.39215686274509803,
+   "by_kind": {
+    "bfcl_single": {
+     "correct": 0,
+     "n": 400,
+     "acc": 0.0
+    },
+    "bfcl_multiple": {
+     "correct": 0,
+     "n": 400,
+     "acc": 0.0
+    },
+    "bfcl_parallel": {
+     "correct": 0,
+     "n": 440,
+     "acc": 0.0
+    },
+    "bfcl_abstain": {
+     "correct": 800,
+     "n": 800,
+     "acc": 1.0
+    }
+   }
+  },
+  "retention": {
+   "overall_retention": 0.42466960352422906,
+   "per_kind": {
+    "bfcl_abstain": {
+     "kept": 482,
+     "of": 482
+    },
+    "bfcl_multiple": {
+     "kept": 0,
+     "of": 270
+    },
+    "bfcl_parallel": {
+     "kept": 0,
+     "of": 156
+    },
+    "bfcl_single": {
+     "kept": 0,
+     "of": 227
+    }
+   }
+  },
+  "retention_rule": ">=98% overall and >=95% per kind of base-correct items"
+ },
+ "artifact": {
+  "base_model": "LiquidAI/LFM2-8B-A1B",
+  "fp16_bytes": 16680151504,
+  "shipped_shard_bytes": 1615168995,
+  "pct_of_fp16_shards": 9.68,
+  "pct_of_fp16_with_tokenizer_and_code": 9.71,
+  "method": "router-mass expert pruning (20 of 32 kept) + per-expert 2-bit GPTQ (Hadamard-rotated, per-group MSE clipping) + 4-bit RTN non-experts + 4-bit RTN tied embedding/head; bit-packed, zstd",
+  "calibration": "60 unlabelled texts (general web, GSM8K train questions, chat, tool transcripts); disjoint from every exam/teach/annotation item"
+ },
+ "feedback": {
+  "annotations_allowed": 25,
+  "annotations_used": 15,
+  "annotation_source": "locked annot_bfcl.jsonl (sha256 ed5115104ff21542f7eec2484cf04e85645d9821df8256b7ce4e2e05cb67bc6c)",
+  "mechanism": "forward-only direct-logit attribution; prune (zero) the existing expert neurons that push the model's prediction on annotated mistakes, protecting those that push correct predictions; no weight values written, no new parameter, no stored annotations, no prompt edit",
+  "mask_channels": 864,
+  "mask_bytes": 5198,
+  "teach_set": {
+   "items": 200,
+   "sha256": "21c0815605edd30e6a394268c01c27d0610c9e6d2b988ecba05b1046d5016c92"
+  },
+  "arms": {
+   "empty (artifact as shipped)": 100,
+   "real labels (15 annotations)": 99,
+   "shuffled labels (same items)": 99
+  },
+  "outcome": "no measurable change on the locked teach set; reported as a null result"
+ },
+ "dev_probes": {
+  "note": "development pool only; same prompts/scorer as the exam; never used to select on exam data",
+  "base_tool_calling_dev_200": {
+   "correct": 74,
+   "acc": 0.37
+  },
+  "compressed_tool_calling_dev_200": {
+   "correct": 110,
+   "acc": 0.55,
+   "composition": "0/90 correctly-called valid calls, 110/110 abstains"
+  },
+  "rtn_clip_2bit_routing_400": {
+   "acc": 0.51,
+   "retention": 0.806
+  },
+  "prune_only_k28_bf16_dev": {
+   "retention": 0.932
+  },
+  "gptq_vs_rtn_output_error": {
+   "rtn_rel_err": 0.322,
+   "gptq_rel_err": 0.077,
+   "ratio": 4.2
+  }
+ }
+}

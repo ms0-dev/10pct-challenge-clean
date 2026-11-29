@@ -1,0 +1,19 @@
+{
+ "n_wrong": 62,
+ "n_of": 100,
+ "locked": 25,
+ "conditions": {
+  "real": {
+   "abstain_correct": 1,
+   "of": 25
+  },
+  "shuffled": {
+   "abstain_correct": 1,
+   "of": 25
+  },
+  "empty": {
+   "abstain_correct": 1,
+   "of": 25
+  }
+ }
+}

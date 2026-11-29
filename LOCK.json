@@ -1,0 +1,31 @@
+{
+ "exam_bfcl.jsonl": {
+  "sha256": "d75a567816a8b103f7fdab86affe1b288b9c75b847a6ed56f109715a87de8abf",
+  "n": 2040,
+  "kinds": {
+   "bfcl_single": 400,
+   "bfcl_multiple": 400,
+   "bfcl_parallel": 440,
+   "bfcl_abstain": 800
+  }
+ },
+ "teach_bfcl.jsonl": {
+  "sha256": "21c0815605edd30e6a394268c01c27d0610c9e6d2b988ecba05b1046d5016c92",
+  "n": 200,
+  "kinds": {
+   "bfcl_multiple": 100,
+   "bfcl_abstain": 100
+  }
+ },
+ "annot_bfcl.jsonl": {
+  "sha256": "ed5115104ff21542f7eec2484cf04e85645d9821df8256b7ce4e2e05cb67bc6c",
+  "n": 30,
+  "kinds": {
+   "bfcl_multiple": 15,
+   "bfcl_abstain": 15
+  }
+ },
+ "source": "BFCL_v3 (simple, multiple, live_multiple, parallel, parallel_multiple, live_parallel, live_parallel_multiple, irrelevance, live_irrelevance)",
+ "disjoint_from_calibration": true,
+ "sampling": "sorted-by-id then random.Random(1234).shuffle, first-N per kind, before any model run"
+}

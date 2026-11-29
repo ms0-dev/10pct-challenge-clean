@@ -1,0 +1,17 @@
+{
+ "real": {
+  "items": 13,
+  "locked_correct": 0,
+  "of": 13
+ },
+ "shuffled": {
+  "items": 13,
+  "locked_correct": 0,
+  "of": 13
+ },
+ "empty": {
+  "items": 0,
+  "locked_correct": 0,
+  "of": 13
+ }
+}

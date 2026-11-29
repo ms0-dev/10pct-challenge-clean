@@ -1,0 +1,1390 @@
+[
+ {
+  "id": "live_multiple_2-1-0",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "ride"
+  ],
+  "target": [
+   "uber.ride"
+  ],
+  "text": "<|tool_call_start|>[uber.ride(type=\"plus\", loc=\"2150 Shattuck Ave, Berkeley, CA\", time=10)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_601-158-7",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Hotels_4_SearchHotel"
+  ],
+  "target": [
+   "Hotels_4_SearchHotel"
+  ],
+  "text": "<|tool_call_start|>[Hotels_4_SearchHotel(location=\"Kuala Lumpur\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_191-85-0",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "sort_list"
+  ],
+  "target": [
+   "sort_list"
+  ],
+  "text": "<|tool_call_start|>[sort_list(elements=['Sam', 'Alice', 'Jack'], order=\"asc\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_113-44-0",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "list_servers"
+  ],
+  "target": [
+   "list_servers"
+  ],
+  "text": "<|tool_call_start|>[list_servers(server_type=\"mtna\")]<|tool_call_end|>"
+ },
+ {
+  "id": "multiple_27",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "shortest_path"
+  ],
+  "target": [
+   "maps.shortest_path"
+  ],
+  "text": "<|tool_call_start|>[maps.shortest_path(start_location=\"Paris, France\", end_location=\"Rome, Italy\", mode=\"transit\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_15-4-7",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "search"
+  ],
+  "target": [
+   "HNA_NEWS.search"
+  ],
+  "text": "<|tool_call_start|>[HNA_NEWS.search(keyword=\"Son's latest goal\", category=\"Sports\", date_range=\"\", sort_by=\"date\", language=\"EN\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_860-181-1",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Trains_1_FindTrains"
+  ],
+  "target": [
+   "Trains_1_FindTrains"
+  ],
+  "text": "<|tool_call_start|>[Trains_1_FindTrains(_from=\"San Francisco, CA\", to=\"Los Angeles, CA\", date_of_journey=\"2023-04-15\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_887-184-4",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Buses_3_FindBus"
+  ],
+  "target": [
+   "Buses_3_FindBus"
+  ],
+  "text": "<|tool_call_start|>[Buses_3_FindBus(from_city=\"San Diego, CA\", to_city=\"Los Angeles, CA\", departure_date=\"2027-10-15\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_902-185-12",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Payment_1_MakePayment"
+  ],
+  "target": [
+   "Payment_1_MakePayment"
+  ],
+  "text": "<|tool_call_start|>[Payment_1_MakePayment(payment_method=\"debit card\", amount=25.0, receiver=\"Alex\", private_visibility=False)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_520-150-8",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Movies_1_FindMovies"
+  ],
+  "target": [
+   "Movies_1_FindMovies"
+  ],
+  "text": "<|tool_call_start|>[Movies_1_FindMovies(location=\"Saratoga, CA\", theater_name=\"AMC Saratoga\", genre=\"dontcare\", show_type=\"regular\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_230-103-1",
+  "ok": false,
+  "n_calls": 0,
+  "n_target": 1,
+  "stratum": "partial",
+  "calls": [],
+  "target": [
+   "get_contact_information"
+  ],
+  "text": "I'm sorry, I don't have access to a tool that can retrieve the address of Liam Neeson. However, if you provide his full name, I can help with other tasks, such as getting contact information or weather details. If you're looking for a specific address, please ensure you provide the full name or any relevant details. Let me know how I can assist you!"
+ },
+ {
+  "id": "live_multiple_291-130-0",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Hotels_2_SearchHouse"
+  ],
+  "target": [
+   "Hotels_2_SearchHouse"
+  ],
+  "text": "<|tool_call_start|>[Hotels_2_SearchHouse(where_to=\"Austin, TX\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_189-83-0",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "sendHttpRequest"
+  ],
+  "target": [
+   "sendHttpRequest"
+  ],
+  "text": "<|tool_call_start|>[sendHttpRequest(method=\"POST\", url=\"https://httpbin.org/post\", headers={'Content-Type': 'application/json'}, data={'name': 'John Doe', 'email': 'john.doe@example.com'})]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_665-162-7",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Events_3_FindEvents"
+  ],
+  "target": [
+   "Events_3_FindEvents"
+  ],
+  "text": "<|tool_call_start|>[Events_3_FindEvents(event_type=\"Theater\", city=\"Los Angeles, CA\", date=\"2023-03-09\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_115-45-0",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "retrieve_analysis"
+  ],
+  "target": [
+   "analysis_api.AnalysisApi.retrieve_analysis"
+  ],
+  "text": "<|tool_call_start|>[analysis_api.AnalysisApi.retrieve_analysis(project=\"SUPERFANCY\", component=\"AB1010CD\", vulnerability=\"ef903ac-893-f00\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_811-176-2",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Alarm_1_GetAlarms"
+  ],
+  "target": [
+   "Alarm_1_GetAlarms"
+  ],
+  "text": "<|tool_call_start|>[Alarm_1_GetAlarms(user_id=12345)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_733-167-4",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Homes_2_FindHomeByArea"
+  ],
+  "target": [
+   "Homes_2_FindHomeByArea"
+  ],
+  "text": "<|tool_call_start|>[Homes_2_FindHomeByArea(area=\"San Francisco, CA\", intent=\"rent\", number_of_beds=2, number_of_baths=1, has_garage=False, in_unit_laundry=True)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_700-164-16",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Movies_3_FindMovies"
+  ],
+  "target": [
+   "Movies_3_FindMovies"
+  ],
+  "text": "<|tool_call_start|>[Movies_3_FindMovies(directed_by=\"Hari Sama\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_382-137-0",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Services_1_FindProvider"
+  ],
+  "target": [
+   "Services_1_FindProvider"
+  ],
+  "text": "<|tool_call_start|>[Services_1_FindProvider(city=\"Fremont, CA\", is_unisex=True)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_215-91-9",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "experiences_and_education"
+  ],
+  "target": [
+   "experiences_and_education"
+  ],
+  "text": "<|tool_call_start|>[experiences_and_education(person_id=\"1234\", include_experiences=True, include_education=True)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_598-158-4",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "Hotels_4_ReserveHotel"
+  ],
+  "target": [
+   "Hotels_4_SearchHotel"
+  ],
+  "text": "<|tool_call_start|>[Hotels_4_ReserveHotel(place_name=\"Washington D.C.\", check_in_date=\"2023-04-21\", stay_length=3, location=\"Washington D.C., USA\")]<|tool_call_end|>"
+ },
+ {
+  "id": "multiple_144",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "air_quality"
+  ],
+  "target": [
+   "air_quality"
+  ],
+  "text": "<|tool_call_start|>[air_quality(location=\"London\", date=\"2022/08/16\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_56-22-3",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "inventory_management"
+  ],
+  "target": [
+   "inventory_management"
+  ],
+  "text": "<|tool_call_start|>[inventory_management(product_id=\"111\", sizes=['M'], color=\"Any\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_580-157-1",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Media_3_FindMovies"
+  ],
+  "target": [
+   "Media_3_FindMovies"
+  ],
+  "text": "<|tool_call_start|>[Media_3_FindMovies(genre=\"Comedy\", starring=\"Vanessa Przada\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_299-130-8",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Hotels_2_SearchHouse"
+  ],
+  "target": [
+   "Hotels_2_SearchHouse"
+  ],
+  "text": "<|tool_call_start|>[Hotels_2_SearchHouse(where_to=\"Sydney, Australia\", has_laundry_service=True, number_of_adults=3)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_624-160-4",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Payment_1_RequestPayment"
+  ],
+  "target": [
+   "Payment_1_RequestPayment"
+  ],
+  "text": "<|tool_call_start|>[Payment_1_RequestPayment(receiver=\"JohnDoe@example.com\", amount=150.25, private_visibility=True)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_618-159-11",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Events_3_FindEvents"
+  ],
+  "target": [
+   "Events_3_FindEvents"
+  ],
+  "text": "<|tool_call_start|>[Events_3_FindEvents(event_type=\"Music\", city=\"London, UK\", date=\"2023-06-12\")]<|tool_call_end|>"
+ },
+ {
+  "id": "multiple_101",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "gcd"
+  ],
+  "target": [
+   "math.gcd"
+  ],
+  "text": "<|tool_call_start|>[math.gcd(num1=12, num2=18)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_696-164-12",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Movies_3_FindMovies"
+  ],
+  "target": [
+   "Movies_3_FindMovies"
+  ],
+  "text": "<|tool_call_start|>[Movies_3_FindMovies(directed_by=\"Noah Gaynor\", genre=\"Mystery\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_375-134-20",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Movies_3_FindMovies"
+  ],
+  "target": [
+   "Movies_3_FindMovies"
+  ],
+  "text": "<|tool_call_start|>[Movies_3_FindMovies(directed_by=\"Sameh Zoabi\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_798-175-4",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Weather_1_GetWeather"
+  ],
+  "target": [
+   "Weather_1_GetWeather"
+  ],
+  "text": "<|tool_call_start|>[Weather_1_GetWeather(city=\"Long Beach, CA\", date=\"2023-03-10\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_535-151-11",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Events_3_FindEvents"
+  ],
+  "target": [
+   "Events_3_FindEvents"
+  ],
+  "text": "<|tool_call_start|>[Events_3_FindEvents(event_type=\"Music\", city=\"Belvedere, CA\", date=\"2027-10-05\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_999-230-0",
+  "ok": false,
+  "n_calls": 0,
+  "n_target": 1,
+  "stratum": "jsonbody",
+  "calls": [],
+  "target": [
+   "health_api.HealthApi.get_version"
+  ],
+  "text": "<|tool_call_start|>[health_api.HealthApi.get_version]{}]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_464-145-15",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "Hotels_2_SearchHouse"
+  ],
+  "target": [
+   "Travel_1_FindAttractions"
+  ],
+  "text": "<|tool_call_start|>[Hotels_2_SearchHouse(where_to=\"Orlanda\", category=\"Theme Park\", free_entry=True)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_558-154-4",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "RentalCars_3_GetCarsAvailable"
+  ],
+  "target": [
+   "RentalCars_3_GetCarsAvailable"
+  ],
+  "text": "<|tool_call_start|>[RentalCars_3_GetCarsAvailable(city=\"Los Angeles, CA\", start_date=\"2023-05-15\", pickup_time=\"10:00\", end_date=\"2023-05-20\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_736-167-7",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Homes_2_FindHomeByArea"
+  ],
+  "target": [
+   "Homes_2_FindHomeByArea"
+  ],
+  "text": "<|tool_call_start|>[Homes_2_FindHomeByArea(area=\"Benicia, CA\", intent=\"rent\", number_of_beds=2, number_of_baths=1, has_garage=True)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_315-132-5",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Movies_3_FindMovies"
+  ],
+  "target": [
+   "Movies_3_FindMovies"
+  ],
+  "text": "<|tool_call_start|>[Movies_3_FindMovies(directed_by=\"Herbert Ross\", cast=\"James Shapkoff III\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_985-216-0",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "reminders_complete"
+  ],
+  "target": [
+   "reminders_complete"
+  ],
+  "text": "<|tool_call_start|>[reminders_complete(token=\"abc123xyz\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_783-173-5",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Services_4_FindProvider"
+  ],
+  "target": [
+   "Services_4_FindProvider"
+  ],
+  "text": "<|tool_call_start|>[Services_4_FindProvider(city=\"Berkeley, CA\", type=\"Psychologist\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_958-204-0",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "sips"
+  ],
+  "target": [
+   "partner.sips"
+  ],
+  "text": "<|tool_call_start|>[partner.sips(status=\"active\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_22-4-14",
+  "ok": false,
+  "n_calls": 0,
+  "n_target": 1,
+  "stratum": "partial",
+  "calls": [],
+  "target": [
+   "HNA_WQA.search"
+  ],
+  "text": "\ucd5c\uadfc \uc784\uc9c4\uc65c\ub780 \uc815\ubcf4 \uac80\uc0c9 \uacb0\uacfc:\n\n\uc784\uc9c4\uc65c\ub780\uc740 \ub300\ud55c\ubbfc\uad6d\uc758 \uc815\uce58\uc801 \ubc18\ub300\uc640 \ub17c controversy\ub97c \uc758\ubbf8\ud558\uba70, \ucd5c\uadfc \uc5b8\ub860 \ubcf4\ub3c4\uc640 \uc0ac\ubc95\uc801 \ub17c\uc7c1\uc5d0 \ub300\ud55c \uad00\uc2ec\uc774 \ub192\uc2b5\ub2c8\ub2e4. \uad00\ub828 \uae30\uc0ac\uc640 \uc0ac\ubc95\uc801 \ubc1c\uc5b8\uc774 \uc5b8\ub860\uc5d0\uc11c \ud65c\ubc1c\ud558\uac8c \ubcf4\ub3c4\ub418\uba70, \uc8fc\uc694 \ub0b4\uc6a9\uc740 '\uc784\uc9c4\uc65c\ub780', '\ub300\uc120', '\uc815\uce58', '\uc0ac"
+ },
+ {
+  "id": "live_multiple_816-176-7",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Alarm_1_AddAlarm"
+  ],
+  "target": [
+   "Alarm_1_AddAlarm"
+  ],
+  "text": "<|tool_call_start|>[Alarm_1_AddAlarm(new_alarm_time=\"15:30\", new_alarm_name=\"Cleaning\")]<|tool_call_end|>"
+ },
+ {
+  "id": "multiple_116",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "calculate_bmi"
+  ],
+  "target": [
+   "calculate_bmi"
+  ],
+  "text": "<|tool_call_start|>[calculate_bmi(weight=85, height=180)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_876-183-1",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Travel_1_FindAttractions"
+  ],
+  "target": [
+   "Travel_1_FindAttractions"
+  ],
+  "text": "<|tool_call_start|>[Travel_1_FindAttractions(location=\"Paris, France\", free_entry=True, category=\"Historical Landmark\", good_for_kids=True)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_969-210-1",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "order"
+  ],
+  "target": [
+   "uber.eat.order"
+  ],
+  "text": "<|tool_call_start|>[uber.eat.order(restaurant=\"Mcadner's, 123 Fastfood Lane, Chicago, IL\", items=['burgers', 'chicken wings'], quantities=[5, 6])]<|tool_call_end|>"
+ },
+ {
+  "id": "multiple_130",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "calculate_cagr"
+  ],
+  "target": [
+   "calculate_cagr"
+  ],
+  "text": "<|tool_call_start|>[calculate_cagr(initial_value=2000, final_value=3000, period_in_years=4)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_869-182-6",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Movies_1_FindMovies"
+  ],
+  "target": [
+   "Movies_1_FindMovies"
+  ],
+  "text": "<|tool_call_start|>[Movies_1_FindMovies(location=\"San Rafael\", show_date=\"2023-10-01\", genre=\"Imax\", show_type=\"imax\")]<|tool_call_end|>"
+ },
+ {
+  "id": "multiple_83",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "get_all_time_goals"
+  ],
+  "target": [
+   "player_stats.get_all_time_goals"
+  ],
+  "text": "<|tool_call_start|>[player_stats.get_all_time_goals(player_name=\"Lionel Messi\", team_name=\"Barcelona\")]<|tool_call_end|>"
+ },
+ {
+  "id": "multiple_63",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "air_quality_forecast"
+  ],
+  "target": [
+   "air_quality_forecast"
+  ],
+  "text": "<|tool_call_start|>[air_quality_forecast(location=\"New York\", days=7)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_668-162-10",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "Buses_3_FindBus"
+  ],
+  "target": [
+   "Events_3_FindEvents"
+  ],
+  "text": "<|tool_call_start|>[Buses_3_FindBus(from_city=\"New York, NY\", to_city=\"New York, NY\", departure_date=\"2023-10-10\", num_passengers=3, category=\"direct\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_248-112-0",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "get_version"
+  ],
+  "target": [
+   "version_api.VersionApi.get_version"
+  ],
+  "text": "<|tool_call_start|>[version_api.VersionApi.get_version()]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_362-134-7",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Movies_3_FindMovies"
+  ],
+  "target": [
+   "Movies_3_FindMovies"
+  ],
+  "text": "<|tool_call_start|>[Movies_3_FindMovies(directed_by=\"Sujeeth\", genre=\"Action\", cast=\"Supreet Reddy\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_250-114-0",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "get_version"
+  ],
+  "target": [
+   "version_api.VersionApi.get_version"
+  ],
+  "text": "<|tool_call_start|>[version_api.VersionApi.get_version()]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_158-61-0",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "get_adriel_projects"
+  ],
+  "target": [
+   "get_adriel_projects"
+  ],
+  "text": "<|tool_call_start|>[get_adriel_projects(user_id=7623, include_completed=True)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_1011-240-0",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "get_synthetic_credential_names"
+  ],
+  "target": [
+   "get_synthetic_credential_names"
+  ],
+  "text": "<|tool_call_start|>[get_synthetic_credential_names(filter=\"active\", sort_order=\"asc\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_461-145-12",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "Hotels_2_SearchHouse"
+  ],
+  "target": [
+   "Travel_1_FindAttractions"
+  ],
+  "text": "<|tool_call_start|>[Hotels_2_SearchHouse(where_to=\"Paris, France\", good_for_kids=True, rating=\"dontcare\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_273-127-8",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Weather_1_GetWeather"
+  ],
+  "target": [
+   "Weather_1_GetWeather"
+  ],
+  "text": "<|tool_call_start|>[Weather_1_GetWeather(city=\"Phoenix, AZ\", date=\"2023-04-14\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_475-146-0",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Music_3_LookupMusic"
+  ],
+  "target": [
+   "Music_3_LookupMusic"
+  ],
+  "text": "<|tool_call_start|>[Music_3_LookupMusic(artist=\"dontcare\", album=\"dontcare\", genre=\"Electropop\", year=\"2019\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_989-220-0",
+  "ok": false,
+  "n_calls": 0,
+  "n_target": 1,
+  "stratum": "partial",
+  "calls": [],
+  "target": [
+   "get_websites"
+  ],
+  "text": "<|tool_call_start|>[get_websites(status_filter=\"active\", include_metadata=True]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_107-43-5",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "list_files"
+  ],
+  "target": [
+   "list_files"
+  ],
+  "text": "<|tool_call_start|>[list_files(type=\"sav\", include_hidden=True)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_550-152-12",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Homes_2_FindHomeByArea"
+  ],
+  "target": [
+   "Homes_2_FindHomeByArea"
+  ],
+  "text": "<|tool_call_start|>[Homes_2_FindHomeByArea(area=\"Den Denver, CO\", intent=\"rent\", number_of_beds=2, number_of_baths=2, has_garage=False, in_unit_laundry=True)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_572-155-12",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Events_3_FindEvents"
+  ],
+  "target": [
+   "Events_3_FindEvents"
+  ],
+  "text": "<|tool_call_start|>[Events_3_FindEvents(event_type=\"Music\", city=\"Fresno, CA\", date=\"2023-03-10\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_831-178-6",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Music_3_LookupMusic"
+  ],
+  "target": [
+   "Music_3_LookupMusic"
+  ],
+  "text": "<|tool_call_start|>[Music_3_LookupMusic(artist=\"Taylor Swift\", genre=\"Pop\", year=\"dontcare\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_111-43-9",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "dartfx_help"
+  ],
+  "target": [
+   "dartfx_help"
+  ],
+  "text": "<|tool_call_start|>[dartfx_help(topic=\"database optimization\", language=\"Spanish\", format=\"video\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_675-163-0",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Weather_1_GetWeather"
+  ],
+  "target": [
+   "Weather_1_GetWeather"
+  ],
+  "text": "<|tool_call_start|>[Weather_1_GetWeather(city=\"Ciudad de Mexico, MX\", date=\"2023-05-05\")]<|tool_call_end|>"
+ },
+ {
+  "id": "multiple_91",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "find"
+  ],
+  "target": [
+   "recipe.find"
+  ],
+  "text": "<|tool_call_start|>[recipe.find(mainIngredient=\"apple pie\", ingredientLimit=5)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_638-161-6",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "Media_3_FindMovies"
+  ],
+  "target": [
+   "Music_3_LookupMusic"
+  ],
+  "text": "<|tool_call_start|>[Media_3_FindMovies(genre=\"Holiday\", starring=\"Sia\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_130-50-2",
+  "ok": false,
+  "n_calls": 0,
+  "n_target": 1,
+  "stratum": "partial",
+  "calls": [],
+  "target": [
+   "english_llm"
+  ],
+  "text": "<|tool_call_start|>[generate_human_image]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_567-155-7",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Events_3_FindEvents"
+  ],
+  "target": [
+   "Events_3_FindEvents"
+  ],
+  "text": "<|tool_call_start|>[Events_3_FindEvents(event_type=\"Theater\", city=\"Los Angeles, CA\", date=\"2023-03-04\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_897-185-7",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Payment_1_MakePayment"
+  ],
+  "target": [
+   "Payment_1_MakePayment"
+  ],
+  "text": "<|tool_call_start|>[Payment_1_MakePayment(payment_method=\"debit card\", amount=122, receiver=\"John\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_1009-238-0",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "get_website_geo_mapping_rules"
+  ],
+  "target": [
+   "get_website_geo_mapping_rules"
+  ],
+  "text": "<|tool_call_start|>[get_website_geo_mapping_rules(websiteId=\"123e4567-e89b-12d3-a456-426614174000\")]<|tool_call_end|>"
+ },
+ {
+  "id": "multiple_134",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "get_record"
+  ],
+  "target": [
+   "crime_record.get_record"
+  ],
+  "text": "<|tool_call_start|>[crime_record.get_record(case_number=\"CA123456\", county=\"San Diego County\", details=True)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_91-40-1",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "add_postgres_server"
+  ],
+  "target": [
+   "add_postgres_server"
+  ],
+  "text": "<|tool_call_start|>[add_postgres_server(nickname=\"primary_db\", host=\"example.org\", port=5430, database=\"main\", username=\"admin\", password=\"12345\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_763-170-1",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Buses_3_FindBus"
+  ],
+  "target": [
+   "Buses_3_FindBus"
+  ],
+  "text": "<|tool_call_start|>[Buses_3_FindBus(from_city=\"LA, CA\", to_city=\"SD, CA\", departure_date=\"2023-10-01\", num_passengers=2)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_574-156-0",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "Services_1_BookAppointment"
+  ],
+  "target": [
+   "Services_1_FindProvider"
+  ],
+  "text": "<|tool_call_start|>[Services_1_BookAppointment(stylist_name=\"Hair Salon in Berkeley\", appointment_time=\"14:00\", appointment_date=\"2027-10-05\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_830-178-5",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Music_3_LookupMusic"
+  ],
+  "target": [
+   "Music_3_LookupMusic"
+  ],
+  "text": "<|tool_call_start|>[Music_3_LookupMusic(artist=\"Sabaton\", album=\"dontcare\", genre=\"Metal\", year=\"2019\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_344-133-8",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Music_3_LookupMusic"
+  ],
+  "target": [
+   "Music_3_LookupMusic"
+  ],
+  "text": "<|tool_call_start|>[Music_3_LookupMusic(artist=\"Prequelle\", album=\"Prequelle\", genre=\"dontcare\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_359-134-4",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Movies_3_FindMovies"
+  ],
+  "target": [
+   "Movies_3_FindMovies"
+  ],
+  "text": "<|tool_call_start|>[Movies_3_FindMovies(directed_by=\"Josh Cooley\", genre=\"Cult\", cast=\"Bill Hader\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_605-158-11",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Hotels_4_SearchHotel"
+  ],
+  "target": [
+   "Hotels_4_SearchHotel"
+  ],
+  "text": "<|tool_call_start|>[Hotels_4_SearchHotel(location=\"Paris, France\", star_rating=\"3\", number_of_rooms=1)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_1000-231-0",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "get_maintenance_config"
+  ],
+  "target": [
+   "MaintenanceConfigurationApi.get_maintenance_config"
+  ],
+  "text": "<|tool_call_start|>[MaintenanceConfigurationApi.get_maintenance_config(id=\"sandcastle\")]<|tool_call_end|>"
+ },
+ {
+  "id": "multiple_99",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "derivative"
+  ],
+  "target": [
+   "calculus.derivative"
+  ],
+  "text": "<|tool_call_start|>[calculus.derivative(function=\"2x^2\", value=1)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_823-177-6",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Events_3_BuyEventTickets"
+  ],
+  "target": [
+   "Events_3_BuyEventTickets"
+  ],
+  "text": "<|tool_call_start|>[Events_3_BuyEventTickets(event_name=\"Brockhampton Concert\", number_of_tickets=4, date=\"2023-03-13\", city=\"Berkeley\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_592-157-13",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Media_3_FindMovies"
+  ],
+  "target": [
+   "Media_3_FindMovies"
+  ],
+  "text": "<|tool_call_start|>[Media_3_FindMovies(genre=\"Offbeat\", starring=\"Inbal Amirav\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_17-4-9",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "search_recipe"
+  ],
+  "target": [
+   "cookbook.search_recipe"
+  ],
+  "text": "<|tool_call_start|>[cookbook.search_recipe(keyword=\"sikhae\", cuisine=\"Korean\", max_results=10)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_881-183-6",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Travel_1_FindAttractions"
+  ],
+  "target": [
+   "Travel_1_FindAttractions"
+  ],
+  "text": "<|tool_call_start|>[Travel_1_FindAttractions(location=\"San Fran\", free_entry=True, good_for_kids=True)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_332-132-22",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Movies_3_FindMovies"
+  ],
+  "target": [
+   "Movies_3_FindMovies"
+  ],
+  "text": "<|tool_call_start|>[Movies_3_FindMovies(directed_by=\"Kathy Griffin\", genre=\"Crime\", cast=\"Kathy Griffin\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_642-161-10",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "Media_3_FindMovies"
+  ],
+  "target": [
+   "Music_3_LookupMusic"
+  ],
+  "text": "<|tool_call_start|>[Media_3_FindMovies(genre=\"Music\", starring=\"Tyler Shaw\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_173-71-2",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "get_adriel_tech_stack"
+  ],
+  "target": [
+   "get_adriel_tech_stack"
+  ],
+  "text": "<|tool_call_start|>[get_adriel_tech_stack(employee_id=\"123\", include_past_technologies=False)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_473-145-24",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "Hotels_2_SearchHouse"
+  ],
+  "target": [
+   "Travel_1_FindAttractions"
+  ],
+  "text": "<|tool_call_start|>[Hotels_2_SearchHouse(where_to=\"New York, NY\", number_of_adults=1, check_in_date=\"2027-10-01\", check_out_date=\"2027-10-02\", seating_class=\"Economy\", return_date=\"null\", airlines=\"dontcare\")]<|tool_call_end|>"
+ },
+ {
+  "id": "multiple_128",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "calculate_return_on_equity"
+  ],
+  "target": [
+   "calculate_return_on_equity"
+  ],
+  "text": "<|tool_call_start|>[calculate_return_on_equity(net_income=200000000, shareholder_equity=100000000, dividents_paid=200000)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_105-43-3",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "list_files"
+  ],
+  "target": [
+   "dartfx_help"
+  ],
+  "text": "<|tool_call_start|>[list_files(type=\"py\", include_hidden=False)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_534-151-10",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Events_3_FindEvents"
+  ],
+  "target": [
+   "Events_3_FindEvents"
+  ],
+  "text": "<|tool_call_start|>[Events_3_FindEvents(event_type=\"Music\", city=\"Livermore, CA\", date=\"2023-03-06\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_141-54-1",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "get"
+  ],
+  "target": [
+   "stock_price.get"
+  ],
+  "text": "<|tool_call_start|>[stock_price.get(ticker=\"AAPL\", exchange=\"NASDAQ\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_53-22-0",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "inventory_management"
+  ],
+  "target": [
+   "inventory_management"
+  ],
+  "text": "<|tool_call_start|>[inventory_management(product_id=\"V-neck_swate\", sizes=['M', 'L'], color=\"maroon\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_252-116-0",
+  "ok": false,
+  "n_calls": 0,
+  "n_target": 1,
+  "stratum": "jsonbody",
+  "calls": [],
+  "target": [
+   "version_api.VersionApi.get_version"
+  ],
+  "text": "{\n  \"\": \"{\"\": \"{\"': \"\": \"{\"': \"\": \"{\"\": \"\": \"{\"\": \"\": \"{\"\": \"\": \"{\"\": \"\": \"{\"\": \"\": \"{\"\": \"\": \"{\"\": \"\": \"{\"\": \"\": \"{\"\": \"\": \"{\"\": \"\": \"{\"\": \"\": \"{\"\": \"\": \"{\"\": \"\": \"{\"\": \"\": \"{\"\": \"\": \"{\"\": \""
+ },
+ {
+  "id": "live_multiple_770-171-3",
+  "ok": false,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": "wrongname",
+  "calls": [
+   "Restaurants_2_FindRestaurants"
+  ],
+  "target": [
+   "Services_1_FindProvider"
+  ],
+  "text": "<|tool_call_start|>[Restaurants_2_FindRestaurants(category=\"Brunch\", location=\"Burlingame, CA\", has_seating_outdoors=True)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_540-152-2",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Homes_2_FindHomeByArea"
+  ],
+  "target": [
+   "Homes_2_FindHomeByArea"
+  ],
+  "text": "<|tool_call_start|>[Homes_2_FindHomeByArea(area=\"Fremont, CA\", intent=\"rent\", number_of_beds=3, number_of_baths=2, has_garage=True, in_unit_laundry=True)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_1021-250-0",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "restore_mobile_app_alert_config"
+  ],
+  "target": [
+   "restore_mobile_app_alert_config"
+  ],
+  "text": "<|tool_call_start|>[restore_mobile_app_alert_config(id=\"sl8\", created=\"2023-04-01T10:00:00Z\")]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_762-170-0",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "Buses_3_FindBus"
+  ],
+  "target": [
+   "Buses_3_FindBus"
+  ],
+  "text": "<|tool_call_start|>[Buses_3_FindBus(from_city=\"Portland, OR\", to_city=\"Vancouver, BC\", departure_date=\"2023-03-07\", num_passengers=2)]<|tool_call_end|>"
+ },
+ {
+  "id": "live_multiple_92-40-2",
+  "ok": true,
+  "n_calls": 1,
+  "n_target": 1,
+  "stratum": null,
+  "calls": [
+   "list_servers"
+  ],
+  "target": [
+   "list_servers"
+  ],
+  "text": "<|tool_call_start|>[list_servers(server_type=\"postgres\")]<|tool_call_end|>"
+ }
+]
