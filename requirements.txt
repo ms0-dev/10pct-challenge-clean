@@ -1,0 +1,6 @@
+torch>=2.4
+numpy>=1.26
+transformers>=4.48
+accelerate>=0.34
+datasets>=2.20
+zstandard>=0.22

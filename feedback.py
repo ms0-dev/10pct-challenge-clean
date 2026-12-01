@@ -31,7 +31,7 @@ import sys
 
 import torch
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "src"))
 from infer import load_model, apply_feedback  # noqa: E402
 
 MAX_ANNOT = 25

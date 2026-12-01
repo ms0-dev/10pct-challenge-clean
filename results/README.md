@@ -1,34 +1,30 @@
-# results/ — what each file is
+# Benchmark Results (`results/`)
 
-Two artifacts were measured on the locked exam. Both are reported.
+Verbatim per-item model outputs, manifests, feedback control logs, and ablation writeups for `LiquidAI/LFM2-8B-A1B`. Per-model cross-architecture results live under [`experiments/`](../experiments/README.md).
 
-**Artifact A (superseded)** — 20 of 32 experts by router mass, 2-bit GPTQ, 4-bit rest.
-It emitted **zero** tool calls in 2,040 items.
+## Multi-Source Sentiment (Flagship 9.97% & 4.38% Stretch)
 
-| file | contents |
+| File | Contents |
 |---|---|
-| `base.json` | base bf16 per-item output on the locked exam (1,135/2,040) |
-| `artifact.json` | artifact A per-item (800/2,040; every `pred` empty) |
-| `retention.json` | artifact A retention (42.5%; the abstain share is spurious) |
-| `results.json` | artifact A summary |
-| `attribution.md` | why A failed: component attribution (head, non-experts, experts) |
-| `attrib_head_swap.json` | true bf16 head swapped into A — no change |
-| `attrib_base_probe.json` | base vs A, logit of `<\|tool_call_start\|>` |
-| `rule2_investigation.md` | all five dead-end axes, with numbers |
+| `base_sentiment.json` | Base FP16 `LFM2-8B-A1B` per-item output on the locked 2,400-item exam (`2,183/2,400 = 90.96%`) |
+| `exam_sentiment_art.json` | Flagship `9.97%` TCQ+BCOS artifact output (`2,187/2,400 = 91.12%`, **`98.03%` retention**, `98.54%` unseen Amazon) |
+| `exam_sentiment_5pct.json` | `4.38%` (`22.8×`) stretch artifact output (`88.83%` acc, **`94.82%` retention**, `96.29%` unseen Amazon) |
+| `manifest_lfm2_sent_tcq.json` | Packed shard manifest (`1,658,447,291 B` shards = `9.94%`, `1,663,210,068 B` full tree = `9.97%`) |
+| `feedback_sentiment_dla.json` | Disjoint `tweet_eval` DLA feedback proof (`empty 86.3%`, `shuffled 86.3%`, **`real 92.3% (+6.0 pts)`**, `98.9%` nearby) |
+| `feedback_mask_sent_tcq.json` | Recorded 150-channel binary DLA pruning mask |
 
-**Artifact B (shipped)** — all 32 experts, top-768/1792 intermediate dimensions by activation,
-3-bit; non-experts and tied head 4-bit; compacted storage. 9.92% / 9.945% tree.
+## BFCL_v3 Tool Calling & Compression Ablations
 
-| file | contents |
+| File | Contents |
 |---|---|
-| `artifacts_sparse_exam.json` | B per-item output on the locked exam, with texts and audit |
-| `retention_sparse.json` | B retention overall and per kind |
-| `results_sparse.json` | B summary (size, accuracy, per-kind accuracy) |
-| `sparse_artifact.md` | how B was built and the budget sweep behind it |
-
-**Feedback**
-
-| file | contents |
-|---|---|
-| `annotations_real.json`, `annotations_shuffled.json` | the annotation batches used for rules 5–6 |
-| `teach_real.json`, `teach_shuffled.json` | locked teach-set results for the controls |
+| `base.json` | Base BF16 `LFM2-8B-A1B` output on the locked 2,040-item BFCL_v3 exam (`1,135/2,040 = 55.6%`) |
+| `exam_reap20_tcq3b.json` | Best BFCL_v3 run: `REAP-20 + 1216@3b S=64 TCQ` (`~9.86%` FP16, **`82.20%` retention**) |
+| `exam_s1_perlayer.json` | `art_s1` depth-split per-layer mixed precision (`9.91%` FP16, `80.00%` retention) |
+| `exam_mix1024.json` | Uniform `256@3 + 768@2` mixed precision (`9.88%` FP16, `75.15%` retention) |
+| `exam_had_vp.json` | 1D-Hadamard + variance-preserved Lloyd-Max (`9.53%` FP16, `73.30%` retention) |
+| `exam_s1_g128.json` | Zero-point-free symmetric g128 (`9.89%` FP16, `69.69%` retention) |
+| `artifacts_sparse_exam.json` | Uniform `768@3b` activation-ranked sparse artifact (`9.92%` FP16, `69.07%` retention) |
+| `artifact.json` / `retention.json` | Early 20-expert pruned + 2-bit GPTQ baseline (0 tool calls, `42.5%` spurious abstain) |
+| `sparse_artifact.md` | Detailed budget sweep and design notes behind activation-ranked channel sparsity |
+| `rule2_investigation.md` | Component attribution and measured dead ends |
+| `attribution.md` | Head vs non-expert vs expert error attribution |

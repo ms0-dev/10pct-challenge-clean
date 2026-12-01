@@ -59,7 +59,7 @@ cp src/infer.py art_s1/infer.py
 cp src/qpack.py art_s1/qpack.py
 ```
 
-The tier schedule is preserved in `plans/plan_s1.json`. See [HANDOFF.md](../HANDOFF.md)
+The tier schedule is preserved in `plans/plan_s1.json`. See [HANDOFF.md](HANDOFF.md)
 for the current sentiment candidate and its separate build process.
 
 ## Measured

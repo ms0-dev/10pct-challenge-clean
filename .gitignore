@@ -1,12 +1,12 @@
-# artifact shards are distributed as a GitHub Release, not committed here
-artifact/*.pt.zst
-artifact/tokenizer/
+# Packed model artifacts and archives (generated locally or distributed via Releases)
+art_*/
+*.pt.zst
 *.tgz
 *.tar.gz
+
+# Python and virtual environments
 __pycache__/
 *.pyc
-
-# Machine-local environments and generated experiment artifacts
-/.venv/
-/art_*/
-/scratch/art_*/
+.venv/
+venv/
+.pytest_cache/

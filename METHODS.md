@@ -1,6 +1,6 @@
 # Methods, Breakthroughs & Engineering Playbook
 
-A complete reference of every method, mathematical insight, engineering trick, and dead end discovered while solving `DeusExperiments/ten-percent-challenge` (**9/9 PASS at 9.97% FP16** and **4.38% / 22.8× stretch proof** on `LiquidAI/LFM2-8B-A1B`, plus cross-architecture validation on `OLMoE-1B-7B`, `Granite-3.1-3B-A800M`, and `Qwen3-0.6B`).
+A complete technical reference of every compression method, forward-only feedback technique, scaling-law finding, engineering trick, and measured dead end in this repository (**`98.03%` retention at `9.97%` FP16** and **`4.38%` / `22.8×` stretch proof** on `LiquidAI/LFM2-8B-A1B`, plus cross-architecture validation on `OLMoE-1B-7B`, `Granite-3.1-3B-A800M`, and `Qwen3-0.6B`).
 
 All methods below are **100% training-free**: zero gradient updates, zero LoRA/adapters/heads/side memory, zero calibration on exam/test data, and zero feedback injected into prompts.
 

@@ -155,8 +155,8 @@ prompt. `infer.py` applies both the expert channel mask and the operator column 
 
 Beyond the qualifying **9/9 PASS** at `9.97%` fp16 on `LiquidAI/LFM2-8B-A1B`, we tested how far our
 training-free 2D-Hadamard TCQ + BCOS + surgical DLA recipe pushes below 5% and across other MoE
-architectures. Full per-model folders, scripts, and JSON logs live in [`experiments/README.md`](experiments/README.md),
-and the complete technical playbook of every method, trick, and measured dead end is documented in [`METHODS.md`](METHODS.md):
+architectures. Full per-model folders, scripts, and JSON logs live in [`experiments/README.md`](../experiments/README.md),
+and the complete technical playbook of every method, trick, and measured dead end is documented in [`METHODS.md`](../METHODS.md):
 
 | Model | Params (FP16) | Disk Size | % of FP16 | Base Acc | Art Acc | Overall Retention | Unseen Amazon Ret | Rules 5 & 6 Feedback |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
@@ -169,7 +169,7 @@ and the complete technical playbook of every method, trick, and measured dead en
 | **`deepseek-ai/DeepSeek-V2-Lite-Chat`** | 15.70B (31.40 GB) | — | ≤9.85% target | — | — | — | — | Deferred (needs ≥40 GB GPU) |
 | **`Qwen/Qwen3-30B-A3B`** | 30.50B (61.00 GB) | — | ≤9.85% target | — | — | — | — | Deferred (needs ≥80 GB GPU) |
 
-*Earlier controls preserved in [`experiments/README.md`](experiments/README.md#earlier-controls--feedback-only-runs): initial untuned all-40 2-bit Granite run (`13.16%` ret) and uncompressed Banking77 `Qwen3-0.6B` DLA feedback proof (`10% → 100%`).*
+*Earlier controls preserved in [`experiments/README.md`](../experiments/README.md#earlier-controls--feedback-only-runs): initial untuned all-40 2-bit Granite run (`13.16%` ret) and uncompressed Banking77 `Qwen3-0.6B` DLA feedback proof (`10% → 100%`).*
 
 ## Reproduce
 
